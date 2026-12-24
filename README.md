@@ -13,7 +13,7 @@ the stack: RTOSes, toolchains, boot, board bring-up and the test tooling around 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
 - **Currently:** upstreaming Qualcomm Hexagon platform support to **Zephyr** (personal work)
-- **Learning:** virtualization
+- **exploring:** virtualization
 - Mostly in **Zephyr**, with side trips into LLVM/eld
 - Interested in making firmware testable without taking over your build system
 
