@@ -1,22 +1,21 @@
-# Welcome to My GitHub Profile! 👋
+# Hi, I'm Dhruv 👋
 
-Hey there! I'm Dhruv Menon, a passionate Fresher with a keen interest in embedded systems and hardware design, dedicated to leveraging skills in circuit design, embedded coding, and automation to create efficient and automated solutions while continuously enhancing technical knowledge and expertise.
-i don't work on embedded system professionally—it’s just a hobby for now.
+Embedded systems engineer and open-source enthusiast. You'll find me lower in
+the stack: RTOSes, toolchains, boot, board bring-up and the test tooling around them.
 
-## 🔧 Technologies & Tools
-- Languages: C/C++, Python, Bash Scripting, MATLAB
-- Tools: Altium Designer, CMAKE, GCC, QT/QML, Git, LTSpice
-- Technologies: Communication Protocol(UART, I2C, SPI, TCP/IP, MQTT, USB), MCU(STM, AVR), SBC(Raspberry Pi, Beaglebone, Nvidia Jetson), OS(RTOS, Linux)
+- 🚧 **Currently:** upstreaming Qualcomm Hexagon platform support to **Zephyr** (personal work)
+- 📚 **Learning:** virtualization
+- 🔧 Mostly in **Zephyr**, with side trips into LLVM/eld
+- 🧪 Interested in making firmware testable without taking over your build system
 
-## 🌱 Currently Learning
-Exploring Linux kernel programming to enhance autonomous systems.
+## Things I've built
 
-## 👨‍💻 Open Source Contributions
-open to contribute to open-source projects, focusing on embedded systems, robotics, and computer vision.
+| Project | What it is |
+|---|---|
+| [**board-pinout**](https://github.com/malto101/board-pinout) | Interactive board pinout diagrams from YAML: visual editor, validator CLI, and a Sphinx extension. [Live editor →](https://malto101.github.io/board-pinout/editor/) |
+| [**Open-PolyOnTest-Framework**](https://github.com/malto101/Open-PolyOnTest-Framework) | Embedded test framework that fits in kilobytes and scales to HIL, without owning your build system |
+| [**STM32 mouse**](https://github.com/malto101/Basic_stm32_PCB_mouse) | STM32F4 + MPU6050 mouse: custom PCB ([firmware](https://github.com/malto101/Basic_STM32_mouse_Firmware)) |
 
-## 📫 Let's Connect!
-Feel free to reach out for collaborations, tech discussions, or opportunities. You can connect with me on [LinkedIn](https://www.linkedin.com/in/dhruv--menon/).
+## Elsewhere
 
-Looking forward to creating meaningful and innovative technology together! 🚀
-
-EDIT: please dont read all this, I cringe every time I see this profile bio, want to update it but feel so lazy...
+[LinkedIn](https://www.linkedin.com/in/dhruv--menon/) · always happy to talk embedded and open source
